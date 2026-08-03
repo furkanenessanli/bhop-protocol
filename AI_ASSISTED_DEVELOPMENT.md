@@ -20,5 +20,4 @@ BHOP PROTOCOL was created through an iterative human-directed, AI-assisted workf
 - Documentation, release copy, and publishing checklists
 - Image generation and marketing-asset iteration
 
-This disclosure is included because the goal is to present the work honestly: the project demonstrates product direction, iteration, testing, integration, and the ability to finish and ship with modern tools. It is not presented as proof that every line of code was authored manually or that the creator can reproduce every system from memory during a live-coding session.
-
+This workflow reflects how the project was produced: combining product direction, iteration, testing, integration, and modern development tools to take an idea through to a finished Windows release.

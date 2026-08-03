@@ -47,11 +47,11 @@ BHOP PROTOCOL is a Windows first-person movement game focused on bunny hopping, 
 
 ## About the development process
 
-This was an AI-assisted learning and product-development project. It would not be accurate to claim that every line was written unaided.
+BHOP PROTOCOL was developed through a modern, AI-assisted production workflow.
 
-My contribution centered on the game idea, feature decisions, movement feel, tuning, repeated playtesting, visual direction, integration choices, bug reporting, release decisions, and taking the project from an early prototype to a downloadable PC build. AI tools assisted with implementation, debugging, refactoring, documentation, and visual iteration.
+AI tools were used throughout implementation, debugging, refactoring, documentation, and visual iteration. The project was shaped through product decisions, movement tuning, repeated playtesting, visual direction, system integration, scope management, and release preparation.
 
-The project taught me a great deal about turning feedback into concrete changes, testing player feel, managing scope, diagnosing Unity issues, and completing a release pipeline. See [AI_ASSISTED_DEVELOPMENT.md](AI_ASSISTED_DEVELOPMENT.md) for more detail.
+The process provided practical experience in turning feedback into concrete changes, testing player feel, managing scope, diagnosing Unity issues, coordinating modern development tools, and completing a release pipeline. See [AI_ASSISTED_DEVELOPMENT.md](AI_ASSISTED_DEVELOPMENT.md) for more detail.
 
 ## Repository scope
 
@@ -62,4 +62,3 @@ The playable build is distributed separately through itch.io. See [THIRD_PARTY_N
 ## Rights
 
 Unless a file states otherwise, no open-source license is granted. The repository is shared for portfolio and source-review purposes. Third-party names and assets remain the property of their respective owners.
-
